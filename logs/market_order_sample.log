@@ -1,0 +1,6 @@
+2025-01-15 10:23:01 | INFO     | client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:23:01 | INFO     | cli    | Starting trading bot CLI
+2025-01-15 10:23:01 | DEBUG    | client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1736933581432}
+2025-01-15 10:23:01 | INFO     | orders | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None}
+2025-01-15 10:23:02 | DEBUG    | client | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order | body: {"orderId":3816238,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-abc123","price":"0","avgPrice":"94823.10","origQty":"0.01","executedQty":"0.01","cumQuote":"948.231","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1736933582000}
+2025-01-15 10:23:02 | INFO     | orders | Order placed successfully: {'orderId': 3816238, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-abc123', 'price': '0', 'avgPrice': '94823.10', 'origQty': '0.01', 'executedQty': '0.01', 'type': 'MARKET', 'side': 'BUY'}

@@ -1,0 +1,6 @@
+2025-01-15 10:31:44 | INFO     | client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:31:44 | INFO     | cli    | Starting trading bot CLI
+2025-01-15 10:31:44 | DEBUG    | client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 97000.0, 'timeInForce': 'GTC', 'timestamp': 1736934104812}
+2025-01-15 10:31:44 | INFO     | orders | Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 97000.0}
+2025-01-15 10:31:45 | DEBUG    | client | RESPONSE 200 https://testnet.binancefuture.com/fapi/v1/order | body: {"orderId":3816301,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-def456","price":"97000","avgPrice":"0","origQty":"0.01","executedQty":"0.00","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1736934105000}
+2025-01-15 10:31:45 | INFO     | orders | Order placed successfully: {'orderId': 3816301, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-def456', 'price': '97000', 'avgPrice': '0', 'origQty': '0.01', 'executedQty': '0.00', 'type': 'LIMIT', 'side': 'SELL'}
